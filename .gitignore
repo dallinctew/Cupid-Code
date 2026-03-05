@@ -1,0 +1,29 @@
+### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+.vscode
+
+.env
+
+*.wav
+*.webm
+
+**.log
+
+# Python artifacts
+**/__pycache__/
+
+node_modules
+npm-debug.log
+
+**.sqlite3
+
+.DS_Store
+
+# Ignore HLD checklist
+/Documentation/Design/HighLevel/high_level_design_checklist.md

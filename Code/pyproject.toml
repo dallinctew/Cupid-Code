@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "dev"
+version = "0.1.0"
+description = ""
+authors = ["Emma <a02324881@usu.edu>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+django = "^5.0.2"
+requests = "^2.31.0"
+python-dotenv = "^1.0.1"
+djangorestframework = "^3.14.0"
+sendgrid = "^6.11.0"
+openai = "^2.6.1"
+googlemaps = "^4.10.0"
+django-debug-toolbar = "^6.1.0"
+pillow = "^12.0.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
